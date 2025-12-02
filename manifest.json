@@ -1,0 +1,102 @@
+{
+  "name": "Immunization Tracker - Ghana Health Service",
+  "short_name": "Immunization Tracker",
+  "description": "Ghana Health Service - No Child Left Behind - 2030 EPI Agenda",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#006400",
+  "theme_color": "#006400",
+  "orientation": "portrait-primary",
+  "scope": "./",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23006400'/><text x='50' y='65' font-size='60' text-anchor='middle' fill='white' font-family='Arial, sans-serif'>💉</text></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='40' fill='%23006400'/><text x='96' y='120' font-size='80' text-anchor='middle' fill='white' font-family='Arial, sans-serif'>💉</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='80' fill='%23006400'/><text x='256' y='320' font-size='200' text-anchor='middle' fill='white' font-family='Arial, sans-serif'>💉</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "productivity", "utilities"],
+  "shortcuts": [
+    {
+      "name": "Register Child",
+      "short_name": "Register",
+      "description": "Register new child for immunization",
+      "url": "./index.html#registration",
+      "icons": [{
+        "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'><rect width='48' height='48' rx='10' fill='%23006400'/><text x='24' y='30' font-size='24' text-anchor='middle' fill='white'>👶</text></svg>"
+      }]
+    },
+    {
+      "name": "View Dashboard",
+      "short_name": "Dashboard",
+      "description": "View immunization dashboard",
+      "url": "./index.html#dashboard",
+      "icons": [{
+        "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'><rect width='48' height='48' rx='10' fill='%23006400'/><text x='24' y='30' font-size='24' text-anchor='middle' fill='white'>📊</text></svg>"
+      }]
+    },
+    {
+      "name": "Today's Appointments",
+      "short_name": "Appointments",
+      "description": "View today's appointments",
+      "url": "./index.html?show=today",
+      "icons": [{
+        "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'><rect width='48' height='48' rx='10' fill='%23006400'/><text x='24' y='30' font-size='24' text-anchor='middle' fill='white'>📅</text></svg>"
+      }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 630'><rect width='1200' height='630' fill='%23006400'/><text x='600' y='200' font-size='60' text-anchor='middle' fill='white' font-family='Arial, sans-serif'>Immunization Tracker</text><text x='600' y='280' font-size='40' text-anchor='middle' fill='white' font-family='Arial, sans-serif'>Ghana Health Service</text><text x='600' y='360' font-size='30' text-anchor='middle' fill='white' font-family='Arial, sans-serif'>2030 EPI Agenda - No Child Left Behind</text><text x='600' y='480' font-size='80' text-anchor='middle' fill='white'>💉👶🏾</text></svg>",
+      "sizes": "1200x630",
+      "type": "image/svg+xml",
+      "form_factor": "wide"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 750 1334'><rect width='750' height='1334' fill='%23006400'/><text x='375' y='400' font-size='50' text-anchor='middle' fill='white' font-family='Arial, sans-serif'>Immunization Tracker</text><text x='375' y='480' font-size='30' text-anchor='middle' fill='white' font-family='Arial, sans-serif'>Ghana Health Service</text><text x='375' y='580' font-size='80' text-anchor='middle' fill='white'>💉</text><text x='375' y='750' font-size='25' text-anchor='middle' fill='white' font-family='Arial, sans-serif'>Track vaccinations • Monitor coverage • Prevent diseases</text></svg>",
+      "sizes": "750x1334",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ],
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "protocol_handlers": [
+    {
+      "protocol": "web+immunization",
+      "url": "./index.html?action=%s"
+    }
+  ],
+  "edge_side_panel": {
+    "preferred_width": 360
+  },
+  "file_handlers": [
+    {
+      "action": "./index.html",
+      "accept": {
+        "application/json": [".json"],
+        "text/csv": [".csv"]
+      },
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' fill='%23006400'/><text x='12' y='16' font-size='12' text-anchor='middle' fill='white'>📁</text></svg>",
+          "sizes": "24x24"
+        }
+      ]
+    }
+  ]
+}
